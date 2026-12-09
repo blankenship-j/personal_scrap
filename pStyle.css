@@ -42,7 +42,7 @@ p a {
 }
 
 #checkbox-checked-Ta {
-  display: inline-block;
+  display: block;
     background: #dedef1;
     position:relative;
     left:275px;
@@ -56,7 +56,7 @@ p a {
 }
 
 #checkbox-checked-Tl {
-  display: inline-block;
+  display: block;
     background: #dedef1;
     position:relative;
     left:275px;
@@ -70,7 +70,7 @@ p a {
 }
 
 #checkbox-checked Tr {
-  display: inline-block;
+  display: block;
     background: #dedef1;
     position:relative;
     left:275px;
@@ -84,7 +84,7 @@ p a {
 }
 
 #checkbox-checked-Ga {
- display: inline-block;
+ display: block;
     background: #dedef1;
     position:relative;
     left:275px;
@@ -98,7 +98,7 @@ p a {
 }
 
 #checkbox-checked-Gb {
-  display: inline-block;
+  display: block;
     background: #dedef1;
     position:relative;
     left:275px;
@@ -112,7 +112,7 @@ p a {
 }
 
 #checkbox-checked-Gl {
-  display: inline-block;
+  display: block;
     background: #dedef1;
     position:relative;
     left:275px;
